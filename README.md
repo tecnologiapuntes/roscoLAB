@@ -181,3 +181,20 @@ Al pulsar Guardar rosco, después de confirmar el almacenamiento local, se abre 
 - Papelera y copias de seguridad en la pestaña Mis roscos.
 - Centro de ayuda renovado con guías desplegables y accesos rápidos.
 - La confirmación de guardado enlaza directamente a la pestaña Mis roscos de Biblioteca.
+
+## V2.13 — Sorteo inicial y resultados visuales
+- Paso Equipos: elegir equipo 1, equipo 2 o sorteo (por defecto). Sorteo de 3 segundos, con nombres personalizados y ambos cronómetros detenidos; a continuación se aplican el cartel y la cuenta atrás configurados.
+- Resultados con rosco final por participante, aciertos, errores, pendientes, porcentaje, tiempo empleado en partidas cronometradas y vidas en Supervivencia. Empate si ambos tienen los mismos aciertos, como antes.
+- Celebración visual breve para un equipo ganador o rosco individual completo; sonido de final según configuración, respeto a reducción de movimiento.
+- Repetir partida conserva preguntas y opciones, reinicia puntuaciones y tiempo y vuelve a sortear si estaba elegido. Segunda oportunidad permite jugar directamente los errores de un equipo, sin tiempo. Repaso detallado plegado por defecto; impresión y deshacer final en Más opciones.
+- Sin cambios en almacenamiento de roscos, IA, editor ni recursos históricos de Andalucía. Los imprimibles se reservan para V2.14.
+
+## V2.14 · ROSCO LAB en papel
+
+- Acceso «Imprimir / Solucionario» en el editor y en la configuración de partida, y botón «Imprimir» en las tarjetas de la biblioteca.
+- Ficha A4 de preguntas sin respuestas, rosco para colorear con hoja de respuestas, tarjetas recortables y solucionario docente con imágenes, alternativas, explicaciones y fuentes.
+- Selección de nivel y banco; el solucionario permite imprimir todos los niveles y bancos. Se omiten preguntas no válidas y se informa de ello antes de generar la vista previa.
+- Tarjetas de 9, 6 o 4 por A4, solo preguntas o preguntas y respuestas para el presentador, en la misma cara. Si no caben, se aumenta el tamaño automáticamente; si tampoco caben en tamaño grande, se muestra un aviso y se bloquea la impresión desde el botón de la vista previa.
+- Blanco y negro opcional; nombre y fecha en las fichas y roscos. Imágenes proporcionadas, sin recortes. Vista previa en una nueva pestaña/ventana con impresión del navegador o Guardar como PDF. Si el navegador bloquea las ventanas emergentes, hay que permitirlas.
+- El rosco para colorear es una hoja de respuestas para una actividad dirigida oralmente; no incluye preguntas ni imágenes. El formato a doble cara se reserva para una futura versión.
+- Pruebas en Chromium con HTML cargado directamente: cuatro formatos, las tres densidades, solucionario de 216 preguntas, imagen incrustada, aumento de tamaño para preguntas extensas, acceso desde biblioteca y editor. Las pruebas no incluyen impresión física ni recuperación real de imágenes desde IndexedDB publicado en GitHub Pages.
