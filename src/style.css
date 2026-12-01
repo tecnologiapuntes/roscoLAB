@@ -96,3 +96,6 @@ button.good,.preview-correct{background:#13743D;color:#fff}button.bad,.preview-w
 
 /* V2.14.1: selector de impresión estable en pantallas pequeñas. */
 .print-dialog{max-width:calc(100vw - 24px);overscroll-behavior:contain}.print-dialog .print-fields>*{min-width:0}.print-dialog .print-formats .print-symbol{display:block;text-align:center;line-height:1}.print-dialog .print-choice small{overflow-wrap:break-word}.print-dialog #prClose{flex-shrink:0}@media(max-width:550px){.print-dialog .print-choice{min-height:78px;padding:12px}.print-dialog .print-formats{grid-template-columns:minmax(0,1fr)}}
+
+/* V2.15.1 · Vista previa integrada del diseño de tarjetas */
+.print-dialog .card-preview-box{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,285px);gap:12px;align-items:center;padding:12px;background:var(--soft);border:1px solid var(--line);border-radius:12px}.card-preview-box b,.card-preview-box small{display:block}.card-preview-box small{margin-top:6px;line-height:1.45}.card-preview-box iframe{border:0;width:100%;min-width:0;display:block;background:transparent}@media(max-width:550px){.print-dialog .card-preview-box{grid-template-columns:minmax(0,1fr)}.card-preview-box iframe{max-width:300px;justify-self:center}}

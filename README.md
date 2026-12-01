@@ -205,3 +205,7 @@ Al pulsar Guardar rosco, después de confirmar el almacenamiento local, se abre 
 - Los botones de radio de las cuatro tarjetas de impresión tienen dimensiones propias y no heredan el ancho de los campos de texto.
 - Distribución estable a dos columnas y una columna en pantallas estrechas.
 - Sin cambios en los formatos de impresión, el juego ni el almacenamiento.
+
+
+## V2.15.1 — Tarjetas rediseñadas y vista previa
+Seis diseños diferenciados según las propuestas originales: Concurso televisivo, Minimalista educativo, Juego de mesa, Tecnología moderna, Tarjeta clásica y Aula creativa. El selector muestra una tarjeta del banco elegido y actualiza el estilo, el tamaño, el modo presentador y el blanco y negro. La vista previa y la impresión comparten plantilla y estilos; la impresión ajusta el tamaño si el contenido no cabe. Las tarjetas conservan líneas de corte, imágenes y metadatos.
