@@ -198,3 +198,10 @@ Al pulsar Guardar rosco, después de confirmar el almacenamiento local, se abre 
 - Blanco y negro opcional; nombre y fecha en las fichas y roscos. Imágenes proporcionadas, sin recortes. Vista previa en una nueva pestaña/ventana con impresión del navegador o Guardar como PDF. Si el navegador bloquea las ventanas emergentes, hay que permitirlas.
 - El rosco para colorear es una hoja de respuestas para una actividad dirigida oralmente; no incluye preguntas ni imágenes. El formato a doble cara se reserva para una futura versión.
 - Pruebas en Chromium con HTML cargado directamente: cuatro formatos, las tres densidades, solucionario de 216 preguntas, imagen incrustada, aumento de tamaño para preguntas extensas, acceso desde biblioteca y editor. Las pruebas no incluyen impresión física ni recuperación real de imágenes desde IndexedDB publicado en GitHub Pages.
+
+
+## V2.14.1 — Corrección del selector de impresión
+
+- Los botones de radio de las cuatro tarjetas de impresión tienen dimensiones propias y no heredan el ancho de los campos de texto.
+- Distribución estable a dos columnas y una columna en pantallas estrechas.
+- Sin cambios en los formatos de impresión, el juego ni el almacenamiento.
