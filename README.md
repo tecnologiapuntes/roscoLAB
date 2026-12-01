@@ -173,3 +173,11 @@ Al pulsar Guardar rosco, después de confirmar el almacenamiento local, se abre 
 - Continuar restaura el último trabajo aceptado; su estructura queda protegida.
 - Crear otro no elimina los roscos guardados; solo descarta contenido no aceptado previa confirmación.
 - Se conserva el mismo almacenamiento local y la edición de roscos anteriores desde Mis roscos.
+
+
+## V2.12 — Biblioteca unificada y ayuda actualizada
+- Un único acceso en el menú: Biblioteca, con las pestañas Todos los roscos y Mis roscos.
+- La ruta antigua #mis-roscos se redirige a #biblioteca/mis-roscos. Se conservan las claves de almacenamiento.
+- Papelera y copias de seguridad en la pestaña Mis roscos.
+- Centro de ayuda renovado con guías desplegables y accesos rápidos.
+- La confirmación de guardado enlaza directamente a la pestaña Mis roscos de Biblioteca.
