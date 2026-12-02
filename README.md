@@ -1,3 +1,20 @@
+# ROSCO LAB V2.20 · Configuraciones rápidas y prompts mejorados
+
+- Desplegable opcional **Configuraciones rápidas** en Crear con IA, Importar preguntas y en la creación manual de un rosco vacío. Seis opciones: Repaso rápido (10), Rosco clásico (27), Rosco simplificado (23 sin K, W, X, Ñ), Concurso por equipos (54), Dificultad progresiva (81), Concurso completo (162). Se conservan el selector de letras, niveles, bancos y los valores predeterminados.
+- Las configuraciones rápidas no modifican roscos que ya contienen preguntas. En los asistentes con preguntas aceptadas se mantiene la protección de configuración. Antes de cambiar una configuración con una importación pendiente se solicita confirmación.
+- Prompts externos reforzados: adaptación por etapa, dificultad progresiva, conceptos relevantes, claridad, ausencia de huecos y respuestas reveladas, planificación de letras difíciles, variedad y revisión previa. Se mantiene el formato de intercambio y el destino exacto de cada pregunta. Se recomienda generar por bancos a partir de más de 54 preguntas, sin imponerlo.
+- Las reglas de calidad se incorporan a generación general, mejora individual, reparación, correcciones del verificador y generación desde conceptos. No se modifica la IA local experimental ni el motor de importación.
+- Pruebas en Chromium con HTML cargado directamente y almacenamiento simulado: seis configuraciones, edición de letras, alcance por banco, prompts por etapa, JSON y texto, importación de Excel avanzado, protección de preguntas, verificador y adaptación móvil. No se han enviado los prompts a servicios externos: su calidad final depende de la IA y requiere revisión docente.
+- Actualización: sustituir index.html, README.md, src/app.js y src/style.css. Conservar plantillas/ y los datos del navegador. No se modifican los juegos, el PDI, la impresión ni la edición 4D Andalucía.
+
+# ROSCO LAB V2.19 · Verificador avanzado de calidad
+
+- En el editor, pulsa **Revisar calidad** (también disponible en Más opciones → Verificar preguntas). Selecciona banco actual o rosco completo y filtra errores o avisos.
+- Detecta preguntas incompletas, respuestas incompatibles, alternativas inválidas, respuestas repetidas dentro del banco y entre bancos de un mismo nivel, enunciados idénticos dentro del nivel, pistas largas (>180 caracteres o >30 palabras), solución literal y posibles huecos. En los duplicados señala las apariciones posteriores a la primera.
+- Las comprobaciones son locales y orientativas: no verifican exactitud académica, similitud semántica ni dificultad real. Los avisos no bloquean el juego.
+- Edita cualquier letra directamente o marca las preguntas que quieras corregir, abre la ayuda de IA externa, copia las instrucciones y pega la respuesta. Los cambios se previsualizan y solo se aplican tras confirmación. Las correcciones sin mejora o con nuevas incidencias detectadas se rechazan. Al cambiar una respuesta se retira su imagen anterior.
+- Sin cambios en motor de juego, importación, modalidades, impresión ni almacenamiento. No requiere claves API.
+
 # ROSCO LAB V2.18 · Crear rosco unificado
 
 - Un único acceso Crear rosco: manual, IA externa/local e importación sin IA.
