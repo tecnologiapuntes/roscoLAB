@@ -1,0 +1,5 @@
+Amperio
+Batería
+Circuito
+Diodo
+Energía

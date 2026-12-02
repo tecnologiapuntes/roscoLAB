@@ -219,3 +219,15 @@ Al pulsar Guardar rosco, después de confirmar el almacenamiento local, se abre 
 
 ## V2.15.1 — Tarjetas rediseñadas y vista previa
 Seis diseños diferenciados según las propuestas originales: Concurso televisivo, Minimalista educativo, Juego de mesa, Tecnología moderna, Tarjeta clásica y Aula creativa. El selector muestra una tarjeta del banco elegido y actualiza el estilo, el tamaño, el modo presentador y el blanco y negro. La vista previa y la impresión comparten plantilla y estilos; la impresión ajusta el tamaño si el contenido no cabe. Las tarjetas conservan líneas de corte, imágenes y metadatos.
+
+## V2.17 — Importación flexible y listas de conceptos
+- Paso 3 de Crear con IA: permite pegar celdas de Excel, tablas de Word y pares de preguntas/respuestas, así como abrir XLSX, DOCX, CSV, TSV, TXT, MD y JSON (hasta 10 MB por archivo). Para XLSX con varias hojas se elige una cada vez. La lectura se hace en el navegador; no se envían archivos a servidores.
+- Cabeceras Pregunta/Respuesta, Letra/Pregunta/Respuesta o Concepto/Definición. Se reconocen también preguntas numeradas o etiquetadas seguidas de Respuesta: …; las columnas con nivel/banco mantienen sus destinos. Las preguntas sin letra se asignan primero a iniciales disponibles, y luego a letras contenidas compatibles. Revisar la propuesta antes de aceptar. Las preguntas válidas anteriores no se sustituyen.
+- Con varios bancos, se puede elegir el destino en el mismo paso 3, sincronizado con el selector del paso 2. Si el material no indica su destino y hay varios bancos, el usuario debe elegirlo.
+- Paso 2: Crear desde un listado de conceptos prepara un prompt para una IA externa con los conceptos introducidos y las letras pendientes de un banco, sin API. Los resultados se importan en el paso 3 como antes.
+- Limitaciones: no se admiten .xls/.doc antiguos, documentos protegidos ni imágenes incrustadas en Office; las fórmulas sin valor almacenado no se importan. Los documentos sin preguntas y respuestas estructuradas deben utilizar el método de generación con IA. Las validaciones no garantizan la exactitud académica.
+- Pruebas en Chromium con HTML cargado directamente y almacenamiento simulado: XLSX de dos hojas, DOCX con tabla y lista numerada, pegado de celdas, CSV con comillas, tablas y JSON de IA, selección de banco, importación acumulativa y conservación de preguntas válidas. Pendiente comprobar la publicación y el uso con documentos reales de otros docentes.
+
+## V2.17.1 · Guía de importación y plantillas
+
+Guía desplegable en el paso 3 y en Ayuda. Siete archivos de ejemplo en `plantillas/`: dos Excel, dos Word, TXT, CSV y listado de conceptos. Conservar la carpeta `plantillas/` junto a `index.html` al actualizar o publicar. Las plantillas son editables, contienen preguntas de ejemplo y se descargan sin servicios externos. La guía explica los bancos, la asignación de letras y las limitaciones. El motor de importación y de juego se conserva.

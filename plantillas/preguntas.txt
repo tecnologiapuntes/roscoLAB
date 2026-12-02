@@ -1,0 +1,4 @@
+Letra | Pregunta | Respuesta
+A | Unidad de medida de la intensidad de corriente eléctrica. | Amperio
+B | Dispositivo que suministra energía eléctrica mediante reacciones químicas. | Batería
+C | Conjunto de componentes eléctricos conectados. | Circuito
