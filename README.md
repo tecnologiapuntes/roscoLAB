@@ -1,3 +1,13 @@
+## V2.16 · Crear y mejorar preguntas individuales
+
+- En el editor, tanto por letras como en la tabla, pulsa **Mejorar pregunta con IA** (o **Crear pregunta con IA** si falta pregunta o respuesta).
+- Elige simplificar, acortar, aumentar dificultad, reformular, cambiar pregunta y respuesta o buscar respuestas que empiecen por la letra. Solicita 3 o 5 propuestas.
+- Copia el prompt, úsalo en una IA externa y pega todas sus propuestas. Revisa y selecciona una; no se cambia nada hasta pulsar Aplicar. Se conserva el resto del rosco y se autoguarda.
+- Se comprueban letra, banco/nivel si se indican, duplicados, huecos, respuesta incluida y conservación de la solución según el objetivo. La revisión académica sigue siendo responsabilidad docente.
+- Si se conserva el concepto, se conservan imagen y detalles compatibles. Si cambia el concepto, se retiran imagen y alternativas anteriores y se usan solo los nuevos detalles aportados.
+- Configuración inicial de Crear con IA más compacta; no se eliminan campos, selección de letras, generación por bancos ni las dos opciones de generación.
+- Motor de juego, impresión y almacenamiento sin cambios.
+
 # ROSCO LAB V1.4 · Tecnología Insti
 
 Web estática para crear y jugar a roscos de cualquier materia. Sin cuentas ni claves de servicios de IA. Conserva la colección local `roscolab.v1.collection` y la edición original 4D Andalucía.
