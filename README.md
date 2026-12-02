@@ -1,3 +1,11 @@
+# ROSCO LAB V2.18 · Crear rosco unificado
+
+- Un único acceso Crear rosco: manual, IA externa/local e importación sin IA.
+- Importación independiente con las mismas plantillas, validación y guardado acumulativo.
+- Rutas #crear-rosco, #crear-con-ia e #importar-preguntas; se conservan las antiguas rutas.
+- El acceso rápido al último trabajo de importación se guarda por separado del de IA.
+- Sin cambios en motor de juego o impresión.
+
 ## V2.16 · Crear y mejorar preguntas individuales
 
 - En el editor, tanto por letras como en la tabla, pulsa **Mejorar pregunta con IA** (o **Crear pregunta con IA** si falta pregunta o respuesta).
