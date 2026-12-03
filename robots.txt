@@ -1,0 +1,5 @@
+# En GitHub Pages de proyecto, este archivo solo es informativo.
+# La ubicacion efectiva de robots.txt es la raiz del host.
+User-agent: *
+Allow: /
+Sitemap: https://tecnologiapuntes.github.io/roscoLAB/sitemap.xml

@@ -1,3 +1,7 @@
+# ROSCO LAB V3.0.1 · SEO
+
+Sitemap, metadatos, imagen social, favicon, contenido HTML visible, guía pública y documentación de Search Console. El motor y el almacenamiento no se modifican.
+
 # ROSCO LAB V2.20 · Configuraciones rápidas y prompts mejorados
 
 - Desplegable opcional **Configuraciones rápidas** en Crear con IA, Importar preguntas y en la creación manual de un rosco vacío. Seis opciones: Repaso rápido (10), Rosco clásico (27), Rosco simplificado (23 sin K, W, X, Ñ), Concurso por equipos (54), Dificultad progresiva (81), Concurso completo (162). Se conservan el selector de letras, niveles, bancos y los valores predeterminados.

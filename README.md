@@ -1,12 +1,12 @@
-# ROSCO LAB V3.0 · Tecnología Insti
+# ROSCO LAB V3.0.1 · Tecnología Insti
 
-Versión de consolidación de la V2.23. Web estática para preparar y jugar a roscos educativos. No requiere cuenta ni clave API propia. La generación mediante servicios externos es opcional y está sujeta a sus condiciones.
+Actualización de SEO de la V3.0 (versión de consolidación de la V2.23). Web estática para preparar y jugar a roscos educativos. No requiere cuenta ni clave API propia. La generación mediante servicios externos es opcional y está sujeta a sus condiciones.
 
 ## Publicar o actualizar
 
 1. Antes de actualizar, abre la web que ya utilizas y entra en Biblioteca → Mis roscos → Copia de seguridad de todos mis roscos. Guarda el JSON.
 2. Extrae el ZIP completo y copia su contenido (no el directorio contenedor) a la raíz del mismo repositorio y rama de GitHub Pages. Sobrescribe archivos existentes. Conserva las carpetas `assets/`, `andalucia/`, `plantillas/`, `src/`.
-3. En GitHub Desktop, haz Commit y Push. Cuando GitHub Pages termine el despliegue, abre la misma dirección y pulsa Ctrl + F5. Comprueba V3.0 en el pie.
+3. En GitHub Desktop, haz Commit y Push. Cuando GitHub Pages termine el despliegue, abre la misma dirección y pulsa Ctrl + F5. Comprueba V3.0.1 en el pie.
 4. Comprueba Biblioteca → Mis roscos. No borres los datos del navegador. La actualización conserva las claves de almacenamiento existentes. Si cambias de navegador, perfil, origen o equipo, recupera el JSON desde la biblioteca.
 
 ## Crear un rosco
@@ -32,3 +32,7 @@ Los roscos y sus imágenes se almacenan en localStorage e IndexedDB del navegado
 ## Código y documentación
 
 `index.html` está compilado y listo para publicar, sin instalación. Para reconstruir, ejecuta `python build.py` en la raíz. El código está en `src/`. La edición 4D original está en `andalucia/`. El historial de versiones anteriores se conserva en `HISTORIAL.md`. Consulta `PRUEBAS_V3.md` para el alcance real de la revisión.
+
+## Posicionamiento en buscadores y redes
+
+Consulta `SEO_GOOGLE.md` para comprobar la URL de publicación, enviar el sitemap en Search Console y configurar el robots.txt efectivo del dominio. La guía pública `guia-rosco.html` se puede consultar sin JavaScript. Esta versión no instala analíticas ni seguimiento.
