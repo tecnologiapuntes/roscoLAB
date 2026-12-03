@@ -1,0 +1,10 @@
+Amperio: Unidad de medida de la intensidad de corriente eléctrica.
+Batería: Dispositivo que suministra energía eléctrica mediante reacciones químicas.
+Circuito: Conjunto de componentes eléctricos conectados.
+Diodo: Componente que permite el paso de corriente principalmente en un sentido.
+Energía: Capacidad de realizar un trabajo.
+Fusible: Elemento de protección que se funde cuando la corriente es excesiva.
+Generador: Dispositivo que transforma otra forma de energía en electricidad.
+Hercio: Unidad de medida de la frecuencia.
+Interruptor: Dispositivo que permite abrir o cerrar un circuito.
+Julio: Unidad de medida del trabajo en el Sistema Internacional.
